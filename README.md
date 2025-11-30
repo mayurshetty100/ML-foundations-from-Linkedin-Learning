@@ -1,34 +1,45 @@
-# Artificial Intelligence Foundations: Machine Learning
-This is the repository for the LinkedIn Learning course Artificial Intelligence Foundations: Machine Learning. The full course is available from [LinkedIn Learning][lil-course-url].
+# Machine Learning Foundations - Learning Repository
 
-![Artificial Intelligence Foundations: Machine Learning][lil-thumbnail-url] 
+This repository contains code and resources for learning Machine Learning concepts. It serves as a hands-on guide to understanding the machine learning lifecycle, training models, and building pipelines.
 
-Machine learning is the most exciting branch of artificial intelligence. It allows systems to learn from data by identifying patterns and making decisions with little to no human intervention. In this course, you'll navigate the machine learning lifecycle by getting hands-on practice training your first machine learning model. Join instructor Kesha Williams as she explores widely adopted machine learning methods: supervised, unsupervised, and reinforcement. There's a focus on sourcing and preparing data and selecting the best learning algorithm for your project. After training a model, learn to evaluate model performance using standard metrics. Finally, Kesha shows you how to streamline the process by building a machine learning pipeline. If you’re looking to understand the machine learning lifecycle and the steps required to build systems, check out this course.
+## Overview
 
-## Installing
-1. To use these exercise files, you must have the following installed:
-	- Jupyter Notebook environment in the cloud or locally, with the necessary libraries installed
-2. Clone this repository into your local machine using the terminal (Mac), CMD (Windows), or a GUI tool like SourceTree.
+This project focuses on practical applications of machine learning, including:
+- **Supervised Learning**: Training models to make predictions based on labeled data.
+- **Data Preparation**: Sourcing, cleaning, and preparing data for analysis.
+- **Model Evaluation**: Using standard metrics to assess model performance.
+- **Pipelines**: Streamlining the machine learning workflow.
+
+## Repository Contents
+
+### Notebooks
+- **LiL-CrimeModel.ipynb**: Exploration of crime data and modeling.
+- **LiL-HomePrediction.ipynb**: Predicting home prices using various features.
+- **LiL-HomePredictionPipelines.ipynb**: Implementing machine learning pipelines for home price prediction.
+
+### Datasets
+- **housing.csv**: Dataset used for home price prediction tasks.
+- **flowers_*.lst**: Lists of flower image files for training, validation, and testing.
 
 ## Library Dependencies
-Before running the code, make sure to install the following dependencies in your environment.
 
-* pandas - %pip install pandas
-* matplotlib - %pip install matplotlib
-* seaborn - %pip install seaborn
-* scikit-learn - %pip install scikit-learn
-* numpy - %pip install numpy
-* xgboost - %pip install xgboost
+Before running the code, make sure to install the following dependencies in your environment:
 
-### Instructor
+* pandas
+* matplotlib
+* seaborn
+* scikit-learn
+* numpy
+* xgboost
 
-Kesha Williams 
-                            
-Software Engineer and Speaker
+You can install them using pip:
+```bash
+pip install pandas matplotlib seaborn scikit-learn numpy xgboost
+```
 
-                            
+## Usage
 
-Check out my other courses on [LinkedIn Learning](https://www.linkedin.com/learning/instructors/kesha-williams).
-
-[lil-course-url]: https://www.linkedin.com/learning/artificial-intelligence-foundations-machine-learning-22345868?dApp=59033956&leis=LAA
-[lil-thumbnail-url]: https://media.licdn.com/dms/image/D560DAQHTLyEF1VUcKA/learning-public-crop_675_1200/0/1685047176389?e=2147483647&v=beta&t=VHefIu7Q1B_2I8VY36PLJ3XyPde588GFO5DtAWL3kVo
+1. Clone this repository to your local machine.
+2. Ensure you have a Jupyter Notebook environment set up.
+3. Install the required dependencies.
+4. Open the notebooks to explore the code and run the experiments.
